@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
-  "tag": "v1.2.2",
-  "name": "Vanator Strafe v1.2.2",
-  "changelog": "• Sessiz oto-güncelleme (/S) güvenilirlik düzeltmeleri: kurulum sürecini kesebilen taskkill /T kaldırıldı, sessiz güncellemede explorer.exe yeniden başlatması atlandı, güncelleyici gözetmeni CREATE_BREAKAWAY_FROM_JOB ile izole edildi\n• Greatest Strafe amiral gemisi paketi ve AegisSecurity + Themida64 + Vanator Corp. Authenticode imza korundu",
+  "version": "1.2.3",
+  "tag": "v1.2.3",
+  "name": "Vanator Strafe v1.2.3",
+  "changelog": "• Otomatik güncelleme tıklama hatası düzeltildi: üst çubuk Güncelle butonu HTCAPTION sürükleme alanından çıkarıldı ve güncelleme penceresi bağımsız üst pencereye alındı\n• Tek tıkla 'Şimdi Güncelle': indirme bitince sessiz kurulum (/S) ve yeniden başlatma otomatik çalışır, taşınabilir kopyalar da güncellenir\n• NSIS .onInit 64-bit dizin çözümü, TLS 1.2/1.3 zorlaması ve %TEMP%\\VanatorStrafe_Update.log tanı kaydı eklendi",
   "download_url": "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
   "mandatory": false
 }
