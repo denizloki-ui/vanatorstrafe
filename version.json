@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
-  "tag": "v1.2.3",
-  "name": "Vanator Strafe v1.2.3",
-  "changelog": "• Otomatik güncelleme tıklama hatası düzeltildi: üst çubuk Güncelle butonu HTCAPTION sürükleme alanından çıkarıldı ve güncelleme penceresi bağımsız üst pencereye alındı\n• Tek tıkla 'Şimdi Güncelle': indirme bitince sessiz kurulum (/S) ve yeniden başlatma otomatik çalışır, taşınabilir kopyalar da güncellenir\n• NSIS .onInit 64-bit dizin çözümü, TLS 1.2/1.3 zorlaması ve %TEMP%\\VanatorStrafe_Update.log tanı kaydı eklendi",
-  "download_url": "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
-  "mandatory": false
+    "version":  "1.2.4",
+    "tag":  "v1.2.4",
+    "name":  "Vanator Strafe v1.2.4",
+    "changelog":  "• Bağımsız VanatorWatchSvc.exe LocalSystem servisi eklendi (arka planda ve SYSTEM altında çalışır, kapanırsa otomatik yeniden başlatılır)\n• Sırasız WASD ikilileri ve hızlı yön değişimi (A\u003c-\u003eD vb.) + gerçek WinDivert 2.2.2-A düşük gecikmeli UDP motoru aktif edildi\n• Themida64 + AegisSecurity koruma, Vanator Corp. Authenticode PFX imza ve temiz kaldırıcı güncellendi",
+    "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
+    "mandatory":  false
 }
