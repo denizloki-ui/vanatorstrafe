@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.9",
-    "tag":  "v1.2.9",
-    "name":  "Vanator Strafe v1.2.9",
-    "changelog":  "• Çift sürücülü çekirdek motoru (WinDivert 2.2 + Clumsy WinDivert 1.4.3 otomatik yedek): PC\u0027de zombi \\\\.\\\\WinDivert (433+183) kilitli olsa bile tamamen ayrı \\\\.\\\\WinDivert1.4 çekirdek aygıtı üzerinden reboot\u0027suz anında çalışır\n• Gerçek NIC 1.1.1.1 outbound UDP testi (5.10 ms -\u003e 288 ms -\u003e 4.39 ms) ve Overlapped 0 ms temiz kapanış doğrulandı\n• FiveM Raw Input (RIDEV_INPUTSINK) + 280±40 ms outbound UDP + native \u0027Kur ve Başlat\u0027",
+    "version":  "1.3.1",
+    "tag":  "v1.3.1",
+    "name":  "Vanator Strafe v1.3.1",
+    "changelog":  "• Outbound UDP strafe gecikmesi ping payıyla 300-350 ms arası rastgele (325 +- 25 ms) olarak ayarlandı\n• Seri basma algılaması güçlendirildi: donanım yükselen kenar (0-\u003e1) sayacı, OS tuş tekrarı filtresi, 500 Hz yoklama ve ardışık aynı/farklı WASD basış penceresi (400 ms)\n• Strafe Settings 1 \u0026 2 herkes için açık olmaktan çıkarıldı: tüm 14 seçenek artık yalnızca kendi lisanslı anahtarıyla açılır\n• Windows açılışında SYSTEM oturumunda otomatik başlama + çift WinDivert 2.2/1.4.3 sürücüsü + native \u0027Kur ve Başlat\u0027",
     "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
     "mandatory":  false
 }
