@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.2",
-    "tag":  "v1.3.2",
-    "name":  "Vanator Strafe v1.3.2",
-    "changelog":  "• Gerçek Strafe TP motoru: düz gecikme yerine Clumsy Throttle mantığıyla 300-350 ms (325 +- 25 ms) paket dondurma ve tek patlamada toplu bırakma (burstPulse=1, pulseGapMs=35 ms)\n• FiveM bağlantısını kesmeden sürekli strafe boyunca periyodik anlık TP atlamaları + bırakınca 0 ms anında boşaltma\n• Seri WASD basma + sırasız kombo algılama + 14 lisanslı seçenek koruması",
+    "version":  "1.3.3",
+    "tag":  "v1.3.3",
+    "name":  "Vanator Strafe v1.3.3",
+    "changelog":  "• Gerçek 1 ms Windows zamanlayıcı (timeBeginPeriod) ile 64 Hz yerine tam ~500 Hz WASD tarama ve 1 ms hassas burst boşaltma\n• Hızlı W-A-S-D geçişleri için geçiş/seri basış pencereleri (500/450 ms) ve bırakma kuyruğu (180+140 ms) keskinleştirildi; burst senkron boşluğu 25 ms\u0027ye indirildi\n• Gerçek 300-350 ms (325 +- 25 ms) Freeze-and-Burst TP + 14 lisanslı seçenek koruması",
     "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
     "mandatory":  false
 }
