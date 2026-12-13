@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.6",
-    "tag":  "v1.3.6",
-    "name":  "Vanator Strafe v1.3.6",
-    "changelog":  "• PvP Atış Koruması (fireBypass): Sol tıka bastığın an (0.1 sn bas-çek dahil) lag anında 0 ms\u0027ye iner ve mermin gecikmesiz gider\n• Atışlar arasında otomatik devam: Sol tıkı bıraktıktan 140 ms sonra strafe (175-225 ms patlama + 160 ms canlı akış) arada tekrar çalışmaya başlar; Mouse4/5 peek darbesi destekli\n• Araba sürüşü/koşu koruması (0 ms) + yalnızca FiveM UDP portları + \u003c=48B ENet PING/ACK 0 ms bypass",
+    "version":  "1.3.7",
+    "tag":  "v1.3.7",
+    "name":  "Vanator Strafe v1.3.7",
+    "changelog":  "• Yan fare tuşu (Mouse4/5) tetiklemesi kaldırıldı\n• Sol tıka bastığın an (0.1 sn bas-çek dahil) lag anında 0 ms\u0027ye iner; atışlar arasında (140 ms sonrası) strafe otomatik devam eder\n• Araba sürüşü/koşu koruması (0 ms) + yalnızca FiveM UDP portları + \u003c=48B ENet PING/ACK 0 ms bypass",
     "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
     "mandatory":  false
 }
