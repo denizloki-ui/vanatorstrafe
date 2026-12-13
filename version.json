@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.7",
-    "tag":  "v1.2.7",
-    "name":  "Vanator Strafe v1.2.7",
-    "changelog":  "• WinDivertOpen hata 433 (ERROR_NO_SUCH_DEVICE) kesin çözüldü: eski Clumsy/GoodbyeDPI/silinmiş yoldan kalan bozuk veya DISABLED WinDivert SCM sürücü kaydı otomatik onarılıp doğru WinDivert64.sys ile başlatılır\n• Kurulum sırasında sc stop/delete WinDivert temizliği eklendi\n• Native \u0027Kur ve Başlat\u0027 (/S /LAUNCHAPP) + FiveM Raw Input (RIDEV_INPUTSINK) + ön-ısıtmalı 280±40 ms outbound UDP motoru",
+    "version":  "1.2.8",
+    "tag":  "v1.2.8",
+    "name":  "Vanator Strafe v1.2.8",
+    "changelog":  "• Hata 433 / 1072 (ERROR_SERVICE_MARKED_FOR_DELETE) kesin çözüldü: WinDivert64.sys artık GoodbyeDPI/Clumsy ile çakışmayan bağımsız VanatorDivert çekirdek servisiyle yüklenip WINDIVERT_FLAG_NO_INSTALL ile bağlanır\n• Clumsy çekirdek kuyruk parametreleri (16384 paket / 32 MB WinDivertSetParam) ve öncelik 123 eklendi\n• FiveM Raw Input (RIDEV_INPUTSINK) + ön-ısıtmalı 280±40 ms outbound UDP motoru ve native \u0027Kur ve Başlat\u0027",
     "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
     "mandatory":  false
 }
