@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.5",
-    "tag":  "v1.2.5",
-    "name":  "Vanator Strafe v1.2.5",
-    "changelog":  "• FiveM/GTA V tam ekran DirectInput desteği: Raw Input (RIDEV_INPUTSINK) + fiziksel klavye tarama kodları (klavye düzeninden bağımsız) + WH_KEYBOARD_LL üçlü WASD algılama\n• İlk WASD tuşunda WinDivert ön-ısıtma (kombo geldiğinde 0 ms tepki), NIC checksum offload için WinDivertHelperCalcChecksums ve FiveM OneSync için 280±40 ms gecikme + 260 ms kesintisiz A\u003c-\u003eD geçiş tamponu\n• Kurulum yükseltme/kaldırma takılma düzeltmesi ve C:\\ProgramData\\Vanator\\Strafe\\watcher.log canlı kombo/paket tanı kaydı",
+    "version":  "1.2.6",
+    "tag":  "v1.2.6",
+    "name":  "Vanator Strafe v1.2.6",
+    "changelog":  "• \u0027Kur ve Başlat\u0027 tamamen düzeltildi: PowerShell/-EncodedCommand kaldırıldı, PFX imzalı NSIS paketi doğrudan native CreateProcessW + /S /LAUNCHAPP ile başlatılır\n• Güncelleme penceresindeki taşan sürüm notu yazıları ve \u0027Kur ve Başlat\u0027 buton çakışması + odak çalma hatası giderildi\n• FiveM için Raw Input (RIDEV_INPUTSINK) + ön-ısıtmalı WinDivert 2.2.2-A (280±40 ms) ve VanatorWatchSvc.exe LocalSystem servisi dahil",
     "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
     "mandatory":  false
 }
