@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.3",
-    "tag":  "v1.3.3",
-    "name":  "Vanator Strafe v1.3.3",
-    "changelog":  "• Gerçek 1 ms Windows zamanlayıcı (timeBeginPeriod) ile 64 Hz yerine tam ~500 Hz WASD tarama ve 1 ms hassas burst boşaltma\n• Hızlı W-A-S-D geçişleri için geçiş/seri basış pencereleri (500/450 ms) ve bırakma kuyruğu (180+140 ms) keskinleştirildi; burst senkron boşluğu 25 ms\u0027ye indirildi\n• Gerçek 300-350 ms (325 +- 25 ms) Freeze-and-Burst TP + 14 lisanslı seçenek koruması",
+    "version":  "1.3.4",
+    "tag":  "v1.3.4",
+    "name":  "Vanator Strafe v1.3.4",
+    "changelog":  "• PvP Dengeli Duty-Cycle (Seçenek 1): Yüzde 93 donma yerine 190-240 ms (215 +- 25 ms) paket dondurma patlaması + 135 ms 0 ms canlı akış penceresi\n• Sol tıkla ateş ederken mermi ve hitreg akışı korunur, ortalama ek ping hissiyatı ~100 ms\u0027ye düşerken her döngüde ritmik TP/kayma verir\n• Tüm W-A-S-D komboları ve seri basmalarda 500 Hz tarama + 14 lisanslı seçenek koruması",
     "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
     "mandatory":  false
 }
