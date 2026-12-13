@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.6",
-    "tag":  "v1.2.6",
-    "name":  "Vanator Strafe v1.2.6",
-    "changelog":  "• \u0027Kur ve Başlat\u0027 tamamen düzeltildi: PowerShell/-EncodedCommand kaldırıldı, PFX imzalı NSIS paketi doğrudan native CreateProcessW + /S /LAUNCHAPP ile başlatılır\n• Güncelleme penceresindeki taşan sürüm notu yazıları ve \u0027Kur ve Başlat\u0027 buton çakışması + odak çalma hatası giderildi\n• FiveM için Raw Input (RIDEV_INPUTSINK) + ön-ısıtmalı WinDivert 2.2.2-A (280±40 ms) ve VanatorWatchSvc.exe LocalSystem servisi dahil",
+    "version":  "1.2.7",
+    "tag":  "v1.2.7",
+    "name":  "Vanator Strafe v1.2.7",
+    "changelog":  "• WinDivertOpen hata 433 (ERROR_NO_SUCH_DEVICE) kesin çözüldü: eski Clumsy/GoodbyeDPI/silinmiş yoldan kalan bozuk veya DISABLED WinDivert SCM sürücü kaydı otomatik onarılıp doğru WinDivert64.sys ile başlatılır\n• Kurulum sırasında sc stop/delete WinDivert temizliği eklendi\n• Native \u0027Kur ve Başlat\u0027 (/S /LAUNCHAPP) + FiveM Raw Input (RIDEV_INPUTSINK) + ön-ısıtmalı 280±40 ms outbound UDP motoru",
     "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
     "mandatory":  false
 }
