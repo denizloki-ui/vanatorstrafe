@@ -1,8 +1,12 @@
 {
-  "version": "1.4.1",
-  "tag": "v1.4.1",
-  "name": "Vanator Strafe v1.4.1",
-  "changelog": "â€¢ Profil ve watcher yapÄ±landÄ±rmalarÄ± tam sunucu taraflÄ± (st_v2 + ChaCha20-Poly1305 AEAD) mimariye taÅŸÄ±ndÄ±\nâ€¢ LiveSync telemetri, uzaktan komut/gÃ¼ncelleme desteÄŸi ve Vanator Corp. Authenticode bÃ¼tÃ¼nlÃ¼k doÄŸrulamasÄ± eklendi\nâ€¢ Hem StrafeUI.exe hem VanatorWatchSvc.exe Themida64 + TLS callback korumasÄ±na alÄ±ndÄ±",
-  "download_url": "https://github.com/denizloki-ui/vanatorstrafe/releases/latest/download/Vanator_Strafe_Setup.exe",
-  "mandatory": true
+    "version":  "1.4.4",
+    "tag":  "v1.4.4",
+    "name":  "Vanator Strafe v1.4.4",
+    "release_notes":  "[Zorunlu / Mandatory] v1.4.4: server manifest/mirror fallback + ForceCheckAndInstall race duzeltmesi + version.json",
+    "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/download/v1.4.4/Vanator_Strafe_Setup.exe",
+    "mirror_url":  "https://admin.vanatorkey.online/dl/Vanator_Strafe_Setup.exe",
+    "sha256":  "a6c003f2544116849da987fdc1dd9a94125e34f4374845877a013721b42a7cf5",
+    "size":  15955096,
+    "mandatory":  true,
+    "published_at":  "2026-12-29"
 }
