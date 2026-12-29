@@ -1,12 +1,12 @@
 {
-    "version":  "1.4.4",
-    "tag":  "v1.4.4",
-    "name":  "Vanator Strafe v1.4.4",
-    "release_notes":  "[Zorunlu / Mandatory] v1.4.4: server manifest/mirror fallback + ForceCheckAndInstall race duzeltmesi + version.json",
-    "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/download/v1.4.4/Vanator_Strafe_Setup.exe",
+    "version":  "1.4.5",
+    "tag":  "v1.4.5",
+    "name":  "Vanator Strafe v1.4.5",
+    "release_notes":  "[Zorunlu / Mandatory] v1.4.5: SELF_AUTH_TAMPER hatali blacklist ve local seal resync duzeltmesi",
+    "download_url":  "https://github.com/denizloki-ui/vanatorstrafe/releases/download/v1.4.5/Vanator_Strafe_Setup.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/Vanator_Strafe_Setup.exe",
-    "sha256":  "a6c003f2544116849da987fdc1dd9a94125e34f4374845877a013721b42a7cf5",
-    "size":  15955096,
+    "sha256":  "f400e3a76f74fc7f8ff38912420af50a6a3307d6598860a06d6a475e144f4272",
+    "size":  15923368,
     "mandatory":  true,
     "published_at":  "2026-12-29"
 }
